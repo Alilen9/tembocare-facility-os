@@ -1,0 +1,8 @@
+{
+  "name": "TemboCare Facility OS",
+  "description": "A comprehensive facility management operating system featuring dedicated workflows for clients, technicians, and admin operations. Designed with a focus on speed, status visibility, and proof of work.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
